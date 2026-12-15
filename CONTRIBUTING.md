@@ -39,11 +39,11 @@ If you are a newcomer contributor and have any questions, please do not hesitate
 
 ## Source code contribution ways of working
 
-- For larger contributions create an issue for any required discussion
-- Implement solution on a branch in your fork
-- Make sure to include issue ID (if created) in commit message, and make the message speak for itself
-- Once you're done create a pull request and ask at least one of the maintainers for review
-  - Remember to title your pull request properly as it is used for release notes
+- For larger contributions create an issue for any required discussion.
+- Implement solution on a branch in your fork.
+- Make sure to include issue ID (if created) in commit message, and make the message speak for itself.
+- Once you're done create a pull request and ask at least one of the maintainers for review.
+- Remember to title your pull request properly as it is used for release notes.
 
 ### Recommended workflow for a bug fix
 
@@ -61,23 +61,23 @@ Following these steps saves time for you and for reviewers:
 ### Avoid some common mistakes
 
 **Do**
-- Reproduce the bug before trying to fix it
-- Use the repository pull request template and fill in all of it
-- Read the repository contributing guide
-- Test your changes interactively, in a debugger, and with automated tests
-- Run automated tests locally before submitting a pull request
-- Maintain the pull request until it is merged.  Respond constructively to reviewer feedback and automated reviews. Ideally, respond to post-merge bug reports
-- Respect each other's time. Many people contribute in their spare time
-- Prefer small pull requests
+- Reproduce the bug before trying to fix it.
+- Use the repository pull request template and fill in all of it.
+- Read the repository contributing guide.
+- Test your changes interactively, in a debugger, and with automated tests.
+- Run automated tests locally before submitting a pull request.
+- Maintain the pull request until it is merged.  Respond constructively to reviewer feedback and automated reviews. Ideally, respond to post-merge bug reports.
+- Respect each other's time. Many people contribute in their spare time.
+- Prefer small pull requests.
 
 **Do not**
-- Reformat lines that are not part of your feature or fix within your pull request
-- Commit unrelated files. Separate improvements should be separate pull requests
-- Apply your own standards (code structure or formatting, Maven plugins) that do not align with existing practices in the repository
-- Skip or ignore items in the pull request template
-- Leave review comments unanswered
-- Ask/ping maintainers too soon/frequently
-- Ask for a review or status update repeatedly or too soon (see below)
+- Reformat lines that are not part of your feature or fix within your pull request.
+- Commit unrelated files. Separate improvements should be separate pull requests.
+- Apply your own standards (code structure or formatting, Maven plugins) that do not align with existing practices in the repository.
+- Skip or ignore items in the pull request template.
+- Leave review comments unanswered.
+- Ask/ping maintainers too soon/frequently.
+- Ask for a review or status update repeatedly or too soon (see below).
 
 ### Review etiquette
 
