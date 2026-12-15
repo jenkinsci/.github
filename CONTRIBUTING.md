@@ -119,7 +119,7 @@ $ mvn -f plugin hpi:run
 Run the plugin with the Maven debug launcher and attach your IDE debugger to port 8000:
 
 ```console
-$ mvnDebug hpi:run
+$ mvn hpi:run -Dmaven.hpi.debug=true -Dmaven.hpi.debug.port=8000
 ```
 
 Set a breakpoint on the code you changed, trigger the behavior in the browser, and confirm the code runs the way you expect.
