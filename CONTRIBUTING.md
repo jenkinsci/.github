@@ -25,7 +25,7 @@ There is also a big number of [chat channels](https://jenkins.io/chat/) and thre
 
 ## Newcomers
 
-If you are a newcomer contributor and have any questions, please do not hesitate to ask in the [Newcomers Gitter channel](https://app.gitter.im/#/room/#jenkinsci_newcomer-contributors:gitter.im).
+If you are a newcomer contributor and have any questions, please do not hesitate to ask in the [Newcomers Gitter channel](https://matrix.to/#/#jenkinsci_newcomer-contributors:gitter.im).
 
 ## Useful links
 
