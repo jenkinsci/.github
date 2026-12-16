@@ -42,7 +42,7 @@ If you are a newcomer contributor and have any questions, please do not hesitate
 - For larger contributions create an issue for any required discussion.
 - Implement solution on a branch in your fork.
 - Make sure to include issue ID (if created) in commit message, and make the message speak for itself.
-- Once you're done create a pull request and ask at least one of the maintainers for review.
+- Once you're done, create a pull request.
 - Remember to title your pull request properly as it is used for release notes.
 
 ### Recommended workflow for a bug fix
@@ -50,7 +50,7 @@ If you are a newcomer contributor and have any questions, please do not hesitate
 Following these steps saves time for you and for reviewers:
 
 1. **Reproduce the bug first.** Confirm you can see the problem before you change anything. Otherwise you risk fixing the wrong thing or changing more than is needed.
-2. **Read and follow the contributing guide** of the repository you are changing (this page is only the default).
+2. **Read and follow the contributing guide** of the repository you are changing.
 3. **Make the fix.** Keep the change small and focused.
 4. **Test the fix interactively** (see [CLI](#cli)) and confirm the original problem is gone.
 5. **Step through the fix in a debugger** (see [Debugging](#debugging)) so you see your change execute and can catch logic errors yourself.
@@ -66,7 +66,7 @@ Following these steps saves time for you and for reviewers:
 - Read the repository contributing guide.
 - Test your changes interactively, in a debugger, and with automated tests.
 - Run automated tests locally before submitting a pull request.
-- Maintain the pull request until it is merged.  Respond constructively to reviewer feedback and automated reviews. Ideally, respond to post-merge bug reports.
+- Maintain the pull request until it is merged.  Respond constructively to reviewer feedback and automated reviews. Respond to post-merge bug reports.
 - Respect each other's time. Many people contribute in their spare time.
 - Prefer small pull requests.
 
@@ -82,7 +82,7 @@ Following these steps saves time for you and for reviewers:
 ### Review etiquette
 
 - Respond to every review comment, either with a change that addresses it or with a clear, concise explanation of why you are not making the change.
-- Wait at least **3 days** before asking for a review or an update on the status of a contribution. Reviewers work in many places and contribute from their limited time.
+- Wait at least **7 days** before asking for a review or an update on the status of a contribution. Reviewers work in many places and contribute from their limited time.
 
 ## Run Locally
 
